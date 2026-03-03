@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Éloquence</title>
+    
+    <!---===== Bootstrap & FontAwesome =====-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!--===== Polices =====-->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!--===== fichier CSS =====-->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+
+<!--===== NAVIGATION =====-->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container d-flex align-items-center">
+        <a class="navbar-brand font-serif" href="#">Great Debaters INPT</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto gap-4 align-items-center">
+              <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+              <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+              <li class="nav-item"><a class="nav-link" href="#activites">Activités</a></li>
+              <li class="nav-item"><a class="nav-link" href="#competitions">Compétitions</a></li>
+              <li class="nav-item"><a class="nav-link" href="#equipe">Équipe</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-gold">Nous contacter</a>
+        </div>
+    </div>
+</nav>
+
+    <!--===== ACCUEIL =====-->
+    <header id="accueil" class="hero-section d-flex align-items-center text-center">
+        <div class="container position-relative z-2">
+            <h1 class="display-1 text-white mb-3 font-serif">Bienvenue au <span class="text-gold-gradient">Club GDI</span></h1>
+            <p class="lead text-light mb-5 mx-auto" style="max-width: 700px;">
+                Un espace où les idées s'affrontent et les voix s'élèvent.
+            </p>
+            <button class="btn btn-gold btn-lg px-4" data-bs-toggle="modal" data-bs-target="#modalFormulaire">
+                <i class="fas fa-user-plus me-2"></i> Nous rejoindre
+            </button>
+        </div>
+    </header>
+
+    <!--===== À PROPOS =====-->
+    <section id="apropos" class="section-light py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-accent fw-bold tracking-wide">À PROPOS</h6>
+                <h2 class="display-4 font-serif text-dark mb-3">Qui sommes-nous ?</h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">
+                    Inspirés par les grands orateurs de l'histoire, nous formons la nouvelle génération de débatteurs où chaque argument compte et chaque voix mérite d'être entendue.
+                </p>
+            </div>
+
+            <!--===== Cartes =====-->
+            <!-- Carte 1 -->
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card-clean p-4 h-100">
+                        <div class="icon-square gradient-bg mb-4">
+                            <i class="fas fa-bullseye text-white fa-lg"></i>
+                        </div>
+                        <h4 class="font-serif mb-3">Notre Mission</h4>
+                        <p class="text-muted">Maîtriser l'art du débat et développer la pensée critique à travers l'éloquence et le respect.</p>
+                    </div>
+                </div>
+
+                <!-- Carte 2 -->
+                <div class="col-md-4">
+                    <div class="card-clean p-4 h-100">
+                        <div class="icon-square gradient-bg mb-4">
+                            <i class="fas fa-users text-white fa-lg"></i>
+                        </div>
+                        <h4 class="font-serif mb-3">Notre Communauté</h4>
+                        <p class="text-muted">Une famille d'étudiants aux idées diverses, unis par l'amour du débat et le respect de la parole.</p>
+                    </div>
+                </div>
+
+                <!-- Carte 3 -->
+                <div class="col-md-4">
+                    <div class="card-clean p-4 h-100">
+                        <div class="icon-square gradient-bg mb-4">
+                            <i class="far fa-lightbulb text-white fa-lg"></i>
+                        </div>
+                        <h4 class="font-serif mb-3">Notre Vision</h4>
+                        <p class="text-muted">Faire de chaque membre un orateur d'exception capable d'influencer et d'inspirer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!--===== ACTIVITÉS =====-->
+<section id="activites" class="section-light-alt py-5">
+    <div class="container py-5">
+        <!-- Titre -->
+        <div class="text-center mb-5">
+            <h6 class="text-accent fw-bold tracking-wide">ACTIVITÉS</h6>
+            <h2 class="display-4 font-serif text-dark mb-3">Ce que nous faisons</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Un large éventail d'activités pour développer vos compétences oratoires et votre esprit critique.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!--===== Activité 1 =====-->
+            <div class="col-md-6">
+                <div class="card-clean p-4 h-100">
+                    <div class="icon-box-soft mb-4">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="font-serif h4 mb-3">Séances de débat trilingues</h3>
+                    <p class="text-muted">Entraînez-vous dans l'une de nos trois cellules (Arabe, Français, Anglais). Chaque séance, un nouveau sujet à débattre pour affûter vos arguments et perfectionner votre éloquence.</p>
+                </div>
+            </div>
+
+            <!--===== Activité 2 =====-->
+            <div class="col-md-6">
+                <div class="card-clean p-4 h-100">
+                    <div class="icon-box-soft mb-4">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="font-serif h4 mb-3">Ateliers de formation</h3>
+                    <p class="text-muted">Maîtrisez les techniques d'argumentation, la rhétorique et l'art de convaincre à travers des workshops animés par nos membres expérimentés.</p>
+                </div>
+            </div>
+
+            <!--===== Activité 3 =====-->
+            <div class="col-md-6">
+                <div class="card-clean p-4 h-100">
+                    <div class="icon-box-soft mb-4">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="font-serif h4 mb-3">Débats inter-écoles</h3>
+                    <p class="text-muted">Rencontrez d'autres clubs de débat lors de rencontres amicales pour échanger des idées, confronter vos arguments et progresser ensemble dans un esprit de fair-play.</p>
+                </div>
+            </div>
+
+            <!--===== Activité 4 =====-->
+            <div class="col-md-6">
+                <div class="card-clean p-4 h-100">
+                    <div class="icon-box-soft mb-4">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="font-serif h4 mb-3">Club de lecture : Literatum</h3>
+                    <p class="text-muted">Chaque mois, un livre est sélectionné pour être lu et débattu. Partagez vos interprétations, analysez les idées et enrichissez votre culture à travers la discussion collective.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!--===== COMPÉTITIONS =====-->
+<section id="competitions" class="section-light py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h6 class="text-accent fw-bold tracking-wide">COMPÉTITIONS</h6>
+            <h2 class="display-4 font-serif text-dark mb-3">Nos compétitions</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Participez aux tournois de débat les plus prestigieux et représentez l'INPT face aux meilleures équipes du pays.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!--===== Compétition 1 =====-->
+            <div class="col-lg-4">
+                <div class="card-clean p-4 h-100">
+                    <span class="badge badge-upcoming mb-3">À venir</span>
+                    
+                    <h3 class="font-serif h4 mb-3">Tournoi UM6SS</h3>
+                    <p class="text-muted mb-4">Compétition sélective organisée par l'Université Mohammed VI des Sciences de la Santé. Représentez l'INPT et affrontez les meilleures équipes universitaires du Maroc.</p>
+                    
+                    <div class="event-details text-muted">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-calendar-alt me-3 text-accent"></i> 26 Avril 2025
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-clock me-3 text-accent"></i> Toute la journée
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt me-3 text-accent"></i> Casablanca
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--===== Compétition 2 =====-->
+            <div class="col-lg-4">
+                <div class="card-clean p-4 h-100">
+                    <span class="badge badge-past mb-3">Passé</span>
+                    
+                    <h3 class="font-serif h4 mb-3">ENSAM TALK X</h3>
+                    <p class="text-muted mb-4">Compétition nationale de prise de parole en public organisée par l'ENSAM Meknès. Nos orateurs ont brillé dans les trois langues : Arabe, Français et Anglais.</p>
+                    
+                    <div class="event-details text-muted">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-calendar-alt me-3 text-accent"></i> 14 Février 2025
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-clock me-3 text-accent"></i> Journée complète
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt me-3 text-accent"></i> ENSAM Meknès
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--===== Compétition 3 =====-->
+            <div class="col-lg-4">
+                <div class="card-clean p-4 h-100">
+                    <span class="badge badge-past mb-3">Passé</span>
+                    
+                    <h3 class="font-serif h4 mb-3">Tournoi IAV</h3>
+                    <p class="text-muted mb-4">Deuxième compétition de débat de l'année à l'Institut Agronomique et Vétérinaire. L'équipe INPT est venue chercher la victoire avec détermination et fierté.</p>
+                    
+                    <div class="event-details text-muted">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-calendar-alt me-3 text-accent"></i> 7 Février 2025
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="far fa-clock me-3 text-accent"></i> Journée complète
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt me-3 text-accent"></i> IAV Rabat
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <!--===== ÉQUIPE =====-->
+    <section id="equipe" class="section-light-alt py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-accent fw-bold tracking-wide">ÉQUIPE</h6>
+                <h2 class="display-4 font-serif text-dark mb-3">Notre équipe</h2>
+                <p class="text-muted">Des passionnés dévoués qui font vivre le club au quotidien.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                
+                <!--===== Membre 1 =====-->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card-clean p-5 text-center h-100">
+                        <div class="avatar-circle gradient-bg mx-auto mb-4">
+                            FM
+                        </div>
+                        <h3 class="font-serif mb-1">Fahd Masroubi</h3>
+                        <p class="text-muted mb-3">Président</p>
+                        
+                        <a href="#" class="linkedin-link">
+                            <i class="fab fa-linkedin me-2"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <!--===== Membre 2 =====-->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card-clean p-5 text-center h-100">
+                        <div class="avatar-circle gradient-bg mx-auto mb-4">
+                            RA
+                        </div>
+                        <h3 class="font-serif mb-1">Rime Aabil</h3>
+                        <p class="text-muted mb-3">Cheffe Cellule Française</p>
+                        
+                        <a href="#" class="linkedin-link">
+                            <i class="fab fa-linkedin me-2"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="row g-4 justify-content-center">
+                <!--===== Membre 3 =====-->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card-clean p-5 text-center h-100">
+                        <div class="avatar-circle gradient-bg mx-auto mb-4">
+                            YH
+                        </div>
+                        <h3 class="font-serif mb-1">Youssef Haddadi</h3>
+                        <p class="text-muted mb-3">Chef Cellule Arabe</p>
+                        
+                        <a href="#" class="linkedin-link">
+                            <i class="fab fa-linkedin me-2"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <!--===== Membre 4 =====-->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card-clean p-5 text-center h-100">
+                        <div class="avatar-circle gradient-bg mx-auto mb-4">
+                            GB
+                        </div>
+                        <h3 class="font-serif mb-1">Ghita Boulmani</h3>
+                        <p class="text-muted mb-3">Cheffe Cellule Anglaise</p>
+                        
+                        <a href="#" class="linkedin-link">
+                            <i class="fab fa-linkedin me-2"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--===== CONTACT =====-->
+<section id="contact" class="section-light py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h6 class="text-accent fw-bold tracking-wide">CONTACT</h6>
+            <h2 class="display-4 font-serif text-dark mb-3">Nous contacter</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Une question ? Une suggestion ? N'hésitez pas à nous écrire, nous vous répondrons dans les plus brefs délais.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card-clean p-5">
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="contactNom" class="form-label">Nom</label>
+                                <input type="text" class="form-control" id="contactNom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="contactPrenom" class="form-label">Prénom</label>
+                                <input type="text" class="form-control" id="contactPrenom" required>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3 mt-3">
+                            <label for="contactEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="contactEmail" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea class="form-control" id="contactMessage" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold w-100">
+                            <i class="far fa-paper-plane me-2"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer-dark py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!--===== Colonne 1 =====-->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="font-serif text-white mb-3">CLUB GDI</h3>
+                    <p class="text-white-50">
+                        Le club qui réunit les étudiants passionnés par le débat, la pensée critique et l'art de convaincre.
+                    </p>
+                </div>
+
+                <!--===== Colonne 2 =====-->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white font-serif mb-3">Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#apropos" class="footer-link">À propos</a></li>
+                        <li class="mb-2"><a href="#activites" class="footer-link">Activités</a></li>
+                        <li class="mb-2"><a href="#competitions" class="footer-link">Compétitions</a></li>
+                        <li class="mb-2"><a href="#equipe" class="footer-link">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <!--===== Colonne 3 =====-->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-white font-serif mb-3">Suivez-nous</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!--===== Copyright =====-->
+            <div class="border-top border-secondary mt-5 pt-4 text-center text-white-50 small">
+                &copy; 2026 Great Debaters INPT. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+<!--===== MODAL =====-->
+    <div class="modal fade" id="modalFormulaire" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title font-serif">Rejoindre Great Debaters</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <iframe src="./join.html" style="width: 100%; height: 80vh; border: none;"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../JAVASCRIPT/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+/* =========================================
+   1. CONFIGURATION GLOBALE
+   ========================================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.text-accent {
+    color: #8c2f39; 
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   2. BARRE DE NAVIGATION (NAVBAR)
+   ========================================= */
+.navbar {
+    background-color: transparent; 
+    transition: all 0.4s ease; 
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    background: linear-gradient(90deg, #8c2f39 0%, #c88a42 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-collapse {
+    flex-grow: 1;
+}
+
+.navbar-nav {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    margin: 0 !important;
+    line-height: 2rem !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #eebf78 !important;
+}
+
+.navbar.bg-white .navbar-nav .nav-link,
+.navbar.navbar-light .navbar-nav .nav-link {
+    color: #1a1a1a !important; 
+    font-weight: 500;
+}
+
+.navbar.bg-white .navbar-nav .nav-link:hover,
+.navbar.navbar-light .navbar-nav .nav-link:hover {
+    color: #8c2f39 !important;
+}
+
+.btn-gradient-rejoindre, .btn-gold {
+    background: linear-gradient(90deg, #8c2f39 0%, #c88a42 100%);
+    color: white !important;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(140, 47, 57, 0.3);
+    transition: transform 0.3s;
+    line-height: 1.5;
+}
+
+.btn-gradient-rejoindre:hover, .btn-gold:hover {
+    transform: scale(1.05);
+    color: white;
+}
+
+/* Menu mobile - fond sombre pour éviter le mélange avec le texte blanc */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: rgba(0, 0, 0, 0.95);
+        padding: 1.5rem;
+        margin-top: 1rem;
+        border-radius: 10px;
+    }
+    
+    .navbar-nav {
+        align-items: flex-start !important;
+    }
+    
+    .btn-gold {
+        margin-top: 1rem;
+        width: 100%;
+    }
+}
+
+/* =========================================
+   3. SECTION HERO (ACCUEIL + MICRO)
+   ========================================= */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('../images/micro.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: white;
+}
+
+.hero-section h1, 
+.hero-section p {
+    text-shadow: 0 4px 15px rgba(0,0,0,0.9);
+}
+
+.text-gold-gradient {
+    background: linear-gradient(to right, #f39c12, #f1c40f, #e67e22);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 4px 20px rgba(243, 156, 18, 0.4);
+    font-weight: bold;
+}
+
+/* =========================================
+   4. SECTIONS CLAIRES (A PROPOS, ETC.)
+   ========================================= */
+.section-light {
+    background-color: #fbf9f6;
+}
+
+.section-light-alt {
+    background-color: #f4f1ea;
+}
+
+/* =========================================
+   5. CARTES ET ELEMENTS
+   ========================================= */
+.card-clean {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.02);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-clean:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(140, 47, 57, 0.1);
+}
+
+.icon-square {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #a63e45 0%, #c88a42 100%);
+    color: white;
+}
+
+.icon-box-soft {
+    width: 60px;
+    height: 60px;
+    background-color: #f5e6e8;
+    color: #8c2f39;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.avatar-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.linkedin-link {
+    color: #8c2f39;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.linkedin-link:hover {
+    color: #c88a42;
+}
+
+/* =========================================
+   6. ÉVÉNEMENTS & BADGES
+   ========================================= */
+.badge {
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.badge-upcoming {
+    background-color: #8c2f39;
+    color: white;
+}
+
+.badge-past {
+    background-color: #e9ecef;
+    color: #6c757d;
+}
+
+/* =========================================
+   7. FOOTER
+   ========================================= */
+.footer-dark {
+    background-color: #231212;
+    color: white;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #eebf78;
+    padding-left: 5px;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #8c2f39;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   8. ANIMATIONS (JAVASCRIPT)
+   ========================================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

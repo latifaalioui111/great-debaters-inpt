@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejoindre Great Debaters</title>
+    
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!--===== Polices =====-->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #8c2f39 0%, #c88a42 100%);
+            padding: 30px 15px;
+            min-height: 100vh;
+        }
+
+        .form-container {
+            background: white;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: #8c2f39;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            color: #8c2f39;
+            border-bottom: 2px solid #c88a42;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            margin-top: 30px;
+        }
+
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+
+        .form-label {
+            color: #333;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .form-control, .form-select {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px 15px;
+            transition: all 0.3s;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #8c2f39;
+            box-shadow: 0 0 0 0.2rem rgba(140, 47, 57, 0.25);
+        }
+
+        .btn-submit {
+            background: linear-gradient(90deg, #8c2f39 0%, #c88a42 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 40px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+
+        .btn-submit:hover {
+            transform: scale(1.05);
+            color: white;
+        }
+
+        .btn-reset {
+            background: #e0e0e0;
+            color: #333;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 40px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 10px;
+            transition: all 0.3s;
+        }
+
+        .btn-reset:hover {
+            background: #bdbdbd;
+        }
+
+        #photoPreview {
+            display: none;
+            margin-top: 15px;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #c88a42;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .terms-box {
+            background: #f5e6e8;
+            padding: 15px;
+            border-left: 4px solid #8c2f39;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        .form-check-input:checked {
+            background-color: #8c2f39;
+            border-color: #8c2f39;
+        }
+
+        .form-range::-webkit-slider-thumb {
+            background: #8c2f39;
+        }
+
+        .form-range::-moz-range-thumb {
+            background: #8c2f39;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1><i class="fas fa-graduation-cap me-2"></i> Rejoindre Great Debaters</h1>
+    <p class="subtitle">Remplissez vos informations pour faire partie de notre communauté</p>
+
+    <form id="registrationForm">
+
+        <!-- PROFILE INFORMATION -->
+        <h3 class="section-title"><i class="fas fa-user me-2"></i> Informations personnelles</h3>
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Nom complet *</label>
+                <input type="text" name="fullName" class="form-control" placeholder="Ex: Latifa Alioui" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Email *</label>
+                <input type="email" name="email" class="form-control" placeholder="latifa@exemple.com" required>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-2">
+            <div class="col-md-6">
+                <label class="form-label">Mot de passe *</label>
+                <input type="password" name="password" class="form-control" minlength="8" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Date de naissance *</label>
+                <input type="date" name="dob" class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-2">
+            <div class="col-md-6">
+                <label class="form-label">Téléphone *</label>
+                <input type="tel" name="phone" class="form-control" placeholder="+212 6XXXXXXXX" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Genre</label>
+                <select name="gender" class="form-select">
+                    <option value="">-- Sélectionner --</option>
+                    <option value="male">Homme</option>
+                    <option value="female">Femme</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Photo de profil (optionnel)</label>
+            <input type="file" id="photo" name="photo" class="form-control" accept="image/*">
+            <img id="photoPreview" alt="Aperçu photo">
+        </div>
+
+        <!-- Informations de l'étudiant-->
+        <h3 class="section-title"><i class="fas fa-school me-2"></i> Informations académiques</h3>
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">ID Étudiant *</label>
+                <input type="number" name="studentId" class="form-control" placeholder="Ex: 123456" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Filière *</label>
+                <select name="department" class="form-select">
+                    <option value="AMOA">AMOA</option>
+                    <option value="ASEDS">ASEDS</option>
+                    <option value="DATA">DATA</option>
+                    <option value="ICCN">ICCN</option>
+                    <option value="SESNUM">SESNUM</option>
+                    <option value="SMART">SMART</option>
+                    <option value="SUD" selected>SUD</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Cycle *</label>
+            <div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="cycle" value="engineering" id="engineering">
+                    <label class="form-check-label" for="engineering">Ingénierie</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="cycle" value="master" id="master">
+                    <label class="form-check-label" for="master">Master</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Compétences</label>
+            <div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" name="skills" value="html" id="html">
+                    <label class="form-check-label" for="html">HTML</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" name="skills" value="css" id="css">
+                    <label class="form-check-label" for="css">CSS</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" name="skills" value="js" id="js">
+                    <label class="form-check-label" for="js">JavaScript</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Professeur préféré</label>
+            <select id="professor" class="form-select">
+                <option value="Hassan-Farsi" selected>Hassan Farsi</option>
+                <option value="Other professor">Autre professeur</option>
+                <option value="You">Vous</option>
+            </select>
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Niveau de satisfaction avec l'INPT (1-10)</label>
+            <input type="range" class="form-range" min="1" max="10" value="7">
+        </div>
+
+        <div class="mt-3">
+            <label class="form-label">Notes additionnelles (optionnel)</label>
+            <textarea class="form-control" rows="4" placeholder="Vos commentaires..."></textarea>
+        </div>
+
+        <!-- TERMS -->
+        <div class="terms-box">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="terms" required>
+                <label class="form-check-label" for="terms">
+                    J'accepte les termes et conditions *
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-submit">
+            <i class="fas fa-paper-plane me-2"></i> S'inscrire
+        </button>
+        <button type="reset" class="btn btn-reset">
+            <i class="fas fa-redo me-2"></i> Réinitialiser
+        </button>
+
+    </form>
+</div>
+
+<footer>
+    <small>© 2026 Great Debaters - INPT - Tous droits réservés</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../JAVASCRIPT/join.js"></script>
+</body>
+</html>
