@@ -121,12 +121,12 @@ body {
 }
 
 /* =========================================
-   3. SECTION HERO (ACCUEIL + MICRO)
+   3. SECTION HERO
    ========================================= */
 .hero-section {
     height: 100vh;
     background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('../images/micro.jpeg'); 
-    background-size: cover;
+    background-size: 80%;  /* Réduit à 80% de la taille */
     background-position: center;
     background-attachment: fixed;
     display: flex;
@@ -295,4 +295,45 @@ body {
 .reveal.active {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* =========================================
+   9. CORRECTIONS MODE SOMBRE (DARK MODE)
+   ========================================= */
+
+/* Correction pour les cartes (activités) en mode sombre */
+[data-bs-theme="dark"] .card-clean,
+body.dark-mode .card-clean {
+    background-color: #2b2b2b; /* Remplace le fond blanc par un gris foncé */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* On s'assure que le texte dans la carte soit bien lisible en mode sombre */
+[data-bs-theme="dark"] .card-clean *,
+body.dark-mode .card-clean * {
+    color: #f8f9fa !important; /* Force le texte en clair */
+}
+
+/* Optionnel : adapter l'icône rose pale en mode sombre */
+[data-bs-theme="dark"] .icon-box-soft,
+body.dark-mode .icon-box-soft {
+    background-color: rgba(140, 47, 57, 0.2);
+    color: #eebf78;
+}
+/* Correction pour la Navbar en mode sombre */
+[data-bs-theme="dark"] .navbar .nav-link,
+body.dark-mode .navbar .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important; /* Assure que le texte reste blanc sur fond sombre */
+}
+
+[data-bs-theme="dark"] .navbar .nav-link:hover,
+body.dark-mode .navbar .nav-link:hover {
+    color: #eebf78 !important; /* Couleur or au survol en mode sombre */
+}
+
+/* Si ta navbar prend un fond sombre en mode sombre via jQuery */
+[data-bs-theme="dark"] .navbar.bg-white,
+body.dark-mode .navbar.bg-white {
+    background-color: #1a1a1a !important; /* Transforme le bg-white en bg-dark */
 }
