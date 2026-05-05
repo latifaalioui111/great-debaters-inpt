@@ -1,8 +1,10 @@
 const form = document.getElementById("registrationForm");
 
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
+const form = document.getElementById("registrationForm");
 
+form.addEventListener("submit", function (event) {
+    // 1. On retire event.preventDefault(); pour laisser le formulaire s'envoyer
+    
     const name = form.fullName.value;
     const email = form.email.value;
 
@@ -10,13 +12,16 @@ form.addEventListener("submit", function (event) {
         "Inscription réussie !\n\n" +
         "Nom : " + name + "\n" +
         "Email : " + email + "\n\n" +
-        "Bienvenue chez Great Debaters 🎤"
+        "Envoi des données au serveur en cours..."
     );
 
-    form.reset();
-    document.getElementById("photoPreview").style.display = "none";
+    // 2. On NE FAIT PAS form.reset() ici, sinon les données envoyées seront vides.
+    // Le serveur s'occupera de changer de page.
 });
 
+// ... gardez le reste du code pour le professeur et la photo ...
+
+ 
 // Professeur bloqué
 const professorSelect = document.getElementById("professor");
 const fixedProfessor = "Hassan-Farsi";
